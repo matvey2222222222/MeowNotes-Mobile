@@ -2,44 +2,39 @@
 
 <div align="center">
 
-![Views](https://hits.sh/github.com/matvey2222222222/MeowNotes-Mobile.svg?style=for-the-badge&label=Просмотры&color=8a2be2)
-![Downloads](https://img.shields.io/github/downloads/matvey2222222222/MeowNotes-Mobile/total?style=for-the-badge&label=Скачивания&color=8a2be2)
-![Version](https://img.shields.io/github/v/release/matvey2222222222/MeowNotes-Mobile?style=for-the-badge&label=Версия&color=8a2be2)
+![Просмотры](https://hits.sh/github.com/matvey2222222222/MeowNotes-Mobile.svg?style=for-the-badge&label=Просмотры&color=8a2be2)
+![Скачивания](https://img.shields.io/github/downloads/matvey2222222222/MeowNotes-Mobile/total?style=for-the-badge&label=Скачивания&color=8a2be2)
+![Версия](https://img.shields.io/github/v/release/matvey2222222222/MeowNotes-Mobile?style=for-the-badge&label=Версия&color=8a2be2)
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**Менеджер заметок для Android с красивым дизайном, напоминаниями, группами и установкой PIN-кода.**
+**Заметки для Android с группами, PIN-кодами и напоминаниями.**
 
 </div>
-
----
 
 ## ✨ Возможности
 
-- 🎨 **Красивый дизайн** — продуманный интерфейс, приятный в использовании
-- ⏰ **Напоминания** — не забудьте о важном
-- 📂 **Группы** — организуйте заметки по категориям
-- 🔒 **PIN-код** — защитите свои записи
+- 🎨 **Оформление** — светлая и тёмная темы, цвета для заметок и групп.
+- 📂 **Группы** — собирайте заметки по темам и быстро находите нужное.
+- 🔒 **PIN для группы** — задайте код и подсказку в меню группы.
+- ⏰ **Напоминания** — выбирайте дату и время и получайте уведомления, даже если приложение закрыто, а экран выключен.
 
----
+## 🔋 Что нового в 1.3.0
 
-## 📱 Установка
+- Сократили фоновую работу при восстановлении расписания напоминаний после перезагрузки.
+- Убрали лишние обращения к системному планировщику при удалении заметок без напоминаний.
+- Проверили доставку на эмуляторе Android с выключенным экраном и в режиме Doze. Уведомление появилось примерно через 0,13 секунды после назначенного времени и было видно в шторке после включения экрана.
 
-Скачайте последнюю версию APK из раздела [Releases](https://github.com/matvey2222222222/MeowNotes-Mobile/releases).
+## 📱 Установка и обновление
 
----
+Скачайте APK из раздела [Releases](https://github.com/matvey2222222222/MeowNotes-Mobile/releases). Релиз подписан тем же ключом, что и предыдущая версия, поэтому его можно установить поверх неё.
+
+Для напоминаний разрешите уведомления в Android. Если приложение предложит включить точные будильники, разрешите их, чтобы напоминания срабатывали ближе к выбранному времени.
 
 ## 🏢 О проекте
 
-**MeowNotes Mobile** — часть экосистемы **MeowSoftware Office**.
-
+**MeowNotes Mobile** — часть экосистемы **MeowSoftware Office**.  
 Разработано **matvey2222222222** в **MeowSoftware**.
 
----
-
-<div align="center">
-
-**Репозиторий:** [matvey2222222222/MeowNotes-Mobile](https://github.com/matvey2222222222/MeowNotes-Mobile)
-
-</div>
+[Репозиторий MeowNotes Mobile](https://github.com/matvey2222222222/MeowNotes-Mobile)
